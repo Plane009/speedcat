@@ -1,6 +1,6 @@
 # SpeedCAT 官网：最新地址与套餐价格
 
-SpeedCAT 官网入口：[点击进入 SpeedCAT 官网](https://aff.kitdude.com/speedcat)
+SpeedCAT 官网入口：[点击进入 SpeedCAT 官网](https://aff.kitdude.com/speedcat?utm_source=github.com%2FPlane009%2Fspeedcat&utm_content=article_inline)
 
 SpeedCAT 是提供月付、年付和流量叠加包的机场服务，月付 ¥20 起，月流量从 100 GB 到 1,000 GB；另有 ¥98 年付小包，以及 600 GB 和 5,000 GB 全年总流量套餐。所有主要套餐不限制客户端数量和速度，支持 AI 工具、流媒体及全平台客户端。
 
@@ -78,7 +78,7 @@ SpeedCAT 套餐按流量从迷你猫、闪电猫、霹雳猫到雷神猫逐级�
 
 ### SpeedCAT 官网地址是什么？
 
-SpeedCAT 官网入口为：[点击进入 SpeedCAT 官网](https://aff.kitdude.com/speedcat)。
+SpeedCAT 官网入口为：[点击进入 SpeedCAT 官网](https://aff.kitdude.com/speedcat?utm_source=github.com%2FPlane009%2Fspeedcat&utm_content=article_inline)。
 
 ### SpeedCAT 最低多少钱？
 
@@ -102,4 +102,4 @@ SpeedCAT 官网入口为：[点击进入 SpeedCAT 官网](https://aff.kitdude.co
 
 ## 进入 SpeedCAT 官网
 
-[点击进入 SpeedCAT 官网，查看套餐和周期折扣](https://aff.kitdude.com/speedcat)
+[点击进入 SpeedCAT 官网，查看套餐和周期折扣](https://aff.kitdude.com/speedcat?utm_source=github.com%2FPlane009%2Fspeedcat&utm_content=article_inline)
